@@ -46,7 +46,10 @@ function validate(file, c) {
 }
 
 const length = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
-const cell = (s) => String(s).replace(/\|/g, '\\|');
+const COLUMNS = 3;
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// X serves a ~680px rendition with name=small, light enough for a grid.
+const thumb = (url) => `${url}${url.includes('?') ? '&' : '?'}name=small`;
 const anchor = (s) => s.toLowerCase().replace(/[^a-z0-9一-鿿 -]/g, '').trim().replace(/ /g, '-');
 
 function render(lang) {
@@ -85,12 +88,20 @@ function render(lang) {
       const videos = c.videos.filter((v) => v.category === id).sort((a, b) => b.likes - a.likes);
       if (!videos.length) continue;
       out.push(`### ${t(en, zhLabel)} (${videos.length})`, '');
-      out.push(t('| Video | Creator | Length | Watch |', '| 视频 | 创作者 | 时长 | 观看 |'));
-      out.push('| --- | --- | --- | --- |');
-      for (const v of videos) {
-        const title = cell(v.title[lang]) + (v.prompt ? t(' · prompt shared', ' · 附提示词') : '');
-        out.push(`| ${title} | [@${v.handle}](https://x.com/${v.handle}) | ${length(v.seconds)} | [X](${v.url}) · [Skillrove](${page}/${v.slug}) |`);
+      out.push('<table>');
+      for (let i = 0; i < videos.length; i += COLUMNS) {
+        out.push('<tr>');
+        for (const v of videos.slice(i, i + COLUMNS)) {
+          const title = esc(v.title[lang]) + (v.prompt ? t(' · <i>prompt shared</i>', ' · <i>附提示词</i>') : '');
+          out.push(`<td width="33%" valign="top">`);
+          out.push(`<a href="${v.url}"><img src="${thumb(v.poster)}" alt="${esc(v.title[lang])}" width="100%"></a><br>`);
+          out.push(`<sub>▶ ${length(v.seconds)}</sub> <b>${title}</b><br>`);
+          out.push(`<sub><a href="https://x.com/${v.handle}">@${esc(v.handle)}</a> · <a href="${v.url}">${t('Watch on X', '在 X 观看')}</a> · <a href="${page}/${v.slug}">Skillrove</a></sub>`);
+          out.push('</td>');
+        }
+        out.push('</tr>');
       }
+      out.push('</table>');
       out.push('');
     }
     out.push(t(

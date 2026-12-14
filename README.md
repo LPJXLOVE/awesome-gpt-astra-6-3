@@ -29,80 +29,306 @@ Sources: [OpenAI: Introducing GPT-6.3 Astra](https://openai.com/index/introducin
 
 ### Launch films (4)
 
-| Video | Creator | Length | Watch |
-| --- | --- | --- | --- |
-| OpenAI's launch film, made by the model itself | [@OpenAI](https://x.com/OpenAI) | 2:09 | [X](https://x.com/OpenAI/status/2131466959531442389) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/openai-442389) |
-| OpenAI Developers introduce the new flagship | [@OpenAIDevs](https://x.com/OpenAIDevs) | 1:16 | [X](https://x.com/OpenAIDevs/status/2131467777986945381) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/openaidevs-945381) |
-| A motion designer's own Astra launch film | [@n1stal](https://x.com/n1stal) | 0:36 | [X](https://x.com/n1stal/status/2131788398826258541) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/n1stal-258541) |
-| A new-role announcement coded from one brief | [@imikerussell](https://x.com/imikerussell) | 0:18 | [X](https://x.com/imikerussell/status/2131500027340116177) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/imikerussell-116177) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAI/status/2131466959531442389"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg?name=small" alt="OpenAI's launch film, made by the model itself" width="100%"></a><br>
+<sub>▶ 2:09</sub> <b>OpenAI's launch film, made by the model itself</b><br>
+<sub><a href="https://x.com/OpenAI">@OpenAI</a> · <a href="https://x.com/OpenAI/status/2131466959531442389">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/openai-442389">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg?name=small" alt="OpenAI Developers introduce the new flagship" width="100%"></a><br>
+<sub>▶ 1:16</sub> <b>OpenAI Developers introduce the new flagship</b><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · <a href="https://x.com/OpenAIDevs/status/2131467777986945381">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/openaidevs-945381">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/n1stal/status/2131788398826258541"><img src="https://pbs.twimg.com/amplify_video_thumb/2131787363328118784/img/4yQIhJ5BG4OzB1jC.jpg?name=small" alt="A motion designer's own Astra launch film" width="100%"></a><br>
+<sub>▶ 0:36</sub> <b>A motion designer's own Astra launch film</b><br>
+<sub><a href="https://x.com/n1stal">@n1stal</a> · <a href="https://x.com/n1stal/status/2131788398826258541">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/n1stal-258541">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/imikerussell/status/2131500027340116177"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131499791397834752/pu/img/MW-hIK7F_2mRO0kF.jpg?name=small" alt="A new-role announcement coded from one brief" width="100%"></a><br>
+<sub>▶ 0:18</sub> <b>A new-role announcement coded from one brief</b><br>
+<sub><a href="https://x.com/imikerussell">@imikerussell</a> · <a href="https://x.com/imikerussell/status/2131500027340116177">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/imikerussell-116177">Skillrove</a></sub>
+</td>
+</tr>
+</table>
 
 ### Games (13)
 
-| Video | Creator | Length | Watch |
-| --- | --- | --- | --- |
-| Aftershock, a one-shot destruction game | [@mattshumer_](https://x.com/mattshumer_) | 0:57 | [X](https://x.com/mattshumer_/status/2131474253505573013) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/mattshumer-573013) |
-| Sunwind, cycling through sunflower fields | [@TokenGremlin](https://x.com/TokenGremlin) | 0:51 | [X](https://x.com/TokenGremlin/status/2131553197080576035) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-576035) |
-| Zombies in a storm-wrecked European city | [@TokenGremlin](https://x.com/TokenGremlin) | 0:43 | [X](https://x.com/TokenGremlin/status/2131546330287784256) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-784256) |
-| A dark fantasy RPG around a gothic cathedral | [@TokenGremlin](https://x.com/TokenGremlin) | 0:56 | [X](https://x.com/TokenGremlin/status/2131539183445446770) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-446770) |
-| An open-world racer turned cyberpunk | [@TokenGremlin](https://x.com/TokenGremlin) | 0:47 | [X](https://x.com/TokenGremlin/status/2132062028676112460) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-112460) |
-| Swinging through New York in a painterly style | [@earthtojake](https://x.com/earthtojake) | 0:30 | [X](https://x.com/earthtojake/status/2131870709098107222) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/earthtojake-107222) |
-| A GTA-style city with 35 Blender-built models | [@kimmonismus](https://x.com/kimmonismus) | 2:00 | [X](https://x.com/kimmonismus/status/2131522912675156443) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/kimmonismus-156443) |
-| A cozy farming MMO from one prompt and a follow-up | [@cagyjan1](https://x.com/cagyjan1) | 0:30 | [X](https://x.com/cagyjan1/status/2131612331314688254) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/cagyjan1-688254) |
-| Paris Métro, a 1:1 simulation with live data | [@Dimillian](https://x.com/Dimillian) | 0:53 | [X](https://x.com/Dimillian/status/2131480908460957867) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/dimillian-957867) |
-| A top-down extraction shooter from one prompt | [@AlexFinn](https://x.com/AlexFinn) | 0:50 | [X](https://x.com/AlexFinn/status/2131489665664664023) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/alexfinn-664023) |
-| An open-world cat simulator, built in an hour | [@BLCNYY](https://x.com/BLCNYY) | 0:25 | [X](https://x.com/BLCNYY/status/2131511491702518091) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/blcnyy-518091) |
-| Foundry Shift, a 6v6 robot shooter | [@VraserX](https://x.com/VraserX) | 1:00 | [X](https://x.com/VraserX/status/2131466276329455851) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/vraserx-455851) |
-| Mistcrown, a miniature town that evolves by itself | [@blueskylh1](https://x.com/blueskylh1) | 0:40 | [X](https://x.com/blueskylh1/status/2131648594050765156) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/blueskylh1-765156) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/mattshumer_/status/2131474253505573013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg?name=small" alt="Aftershock, a one-shot destruction game" width="100%"></a><br>
+<sub>▶ 0:57</sub> <b>Aftershock, a one-shot destruction game</b><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · <a href="https://x.com/mattshumer_/status/2131474253505573013">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/mattshumer-573013">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2131553197080576035"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg?name=small" alt="Sunwind, cycling through sunflower fields" width="100%"></a><br>
+<sub>▶ 0:51</sub> <b>Sunwind, cycling through sunflower fields</b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="https://x.com/TokenGremlin/status/2131553197080576035">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-576035">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg?name=small" alt="Zombies in a storm-wrecked European city" width="100%"></a><br>
+<sub>▶ 0:43</sub> <b>Zombies in a storm-wrecked European city</b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="https://x.com/TokenGremlin/status/2131546330287784256">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-784256">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2131539183445446770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg?name=small" alt="A dark fantasy RPG around a gothic cathedral" width="100%"></a><br>
+<sub>▶ 0:56</sub> <b>A dark fantasy RPG around a gothic cathedral</b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="https://x.com/TokenGremlin/status/2131539183445446770">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-446770">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg?name=small" alt="An open-world racer turned cyberpunk" width="100%"></a><br>
+<sub>▶ 0:47</sub> <b>An open-world racer turned cyberpunk</b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="https://x.com/TokenGremlin/status/2132062028676112460">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/tokengremlin-112460">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/earthtojake/status/2131870709098107222"><img src="https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg?name=small" alt="Swinging through New York in a painterly style" width="100%"></a><br>
+<sub>▶ 0:30</sub> <b>Swinging through New York in a painterly style</b><br>
+<sub><a href="https://x.com/earthtojake">@earthtojake</a> · <a href="https://x.com/earthtojake/status/2131870709098107222">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/earthtojake-107222">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521688105791488/img/d6II_enIrrAVhevs.jpg?name=small" alt="A GTA-style city with 35 Blender-built models" width="100%"></a><br>
+<sub>▶ 2:00</sub> <b>A GTA-style city with 35 Blender-built models</b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="https://x.com/kimmonismus/status/2131522912675156443">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/kimmonismus-156443">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/cagyjan1/status/2131612331314688254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612298812997632/img/mxpZpxseF6p9bVol.jpg?name=small" alt="A cozy farming MMO from one prompt and a follow-up" width="100%"></a><br>
+<sub>▶ 0:30</sub> <b>A cozy farming MMO from one prompt and a follow-up</b><br>
+<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · <a href="https://x.com/cagyjan1/status/2131612331314688254">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/cagyjan1-688254">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dimillian/status/2131480908460957867"><img src="https://pbs.twimg.com/amplify_video_thumb/2131296453607690240/img/5d1q9G9L0mdOLcHX.jpg?name=small" alt="Paris Métro, a 1:1 simulation with live data" width="100%"></a><br>
+<sub>▶ 0:53</sub> <b>Paris Métro, a 1:1 simulation with live data</b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · <a href="https://x.com/Dimillian/status/2131480908460957867">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/dimillian-957867">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488945527717888/img/IyvhKb-xzogdsU8T.jpg?name=small" alt="A top-down extraction shooter from one prompt" width="100%"></a><br>
+<sub>▶ 0:50</sub> <b>A top-down extraction shooter from one prompt</b><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · <a href="https://x.com/AlexFinn/status/2131489665664664023">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/alexfinn-664023">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BLCNYY/status/2131511491702518091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg?name=small" alt="An open-world cat simulator, built in an hour" width="100%"></a><br>
+<sub>▶ 0:25</sub> <b>An open-world cat simulator, built in an hour</b><br>
+<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · <a href="https://x.com/BLCNYY/status/2131511491702518091">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/blcnyy-518091">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/VraserX/status/2131466276329455851"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF.jpg?name=small" alt="Foundry Shift, a 6v6 robot shooter" width="100%"></a><br>
+<sub>▶ 1:00</sub> <b>Foundry Shift, a 6v6 robot shooter</b><br>
+<sub><a href="https://x.com/VraserX">@VraserX</a> · <a href="https://x.com/VraserX/status/2131466276329455851">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/vraserx-455851">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/blueskylh1/status/2131648594050765156"><img src="https://pbs.twimg.com/amplify_video_thumb/2131640908055793664/img/B7C-RGVLxfAQ02Z8.jpg?name=small" alt="Mistcrown, a miniature town that evolves by itself" width="100%"></a><br>
+<sub>▶ 0:40</sub> <b>Mistcrown, a miniature town that evolves by itself</b><br>
+<sub><a href="https://x.com/blueskylh1">@blueskylh1</a> · <a href="https://x.com/blueskylh1/status/2131648594050765156">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/blueskylh1-765156">Skillrove</a></sub>
+</td>
+</tr>
+</table>
 
 ### 3D scenes (14)
 
-| Video | Creator | Length | Watch |
-| --- | --- | --- | --- |
-| Something ends, something begins: 12 hours in Unreal and Blender | [@xikhar](https://x.com/xikhar) | 1:24 | [X](https://x.com/xikhar/status/2131710174582960467) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/xikhar-960467) |
-| Afterlight, global illumination in the browser | [@Dimillian](https://x.com/Dimillian) | 0:30 | [X](https://x.com/Dimillian/status/2131676819099361417) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/dimillian-361417) |
-| 144 years of the Sagrada Família in one timelapse | [@krishnerkar](https://x.com/krishnerkar) | 2:00 | [X](https://x.com/krishnerkar/status/2131877531280347304) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/krishnerkar-347304) |
-| A 19-shot film rendered in C++ with no footage | [@studio_yebisu](https://x.com/studio_yebisu) | 1:00 | [X](https://x.com/studio_yebisu/status/2131579293029597259) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/studio-yebisu-597259) |
-| An aerial film over procedural landscapes | [@LexnLin](https://x.com/LexnLin) | 0:40 | [X](https://x.com/LexnLin/status/2131793126889271687) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/lexnlin-271687) |
-| An ocean with 50,000 living species | [@pter](https://x.com/pter) | 0:50 | [X](https://x.com/pter/status/2131511624758669562) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/pter-669562) |
-| A human hand modeled entirely in code | [@korodesign](https://x.com/korodesign) | 0:14 | [X](https://x.com/korodesign/status/2131615964735348974) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/korodesign-348974) |
-| WALL·E rebuilt in Blender, down to 84 tread links | [@ChrisGPT](https://x.com/ChrisGPT) | 0:60 | [X](https://x.com/ChrisGPT/status/2131645663578653095) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/chrisgpt-653095) |
-| A forest drive from a renderer built from scratch · prompt shared | [@dkundel](https://x.com/dkundel) | 0:40 | [X](https://x.com/dkundel/status/2131537806073684464) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/dkundel-684464) |
-| A night-time rain simulation | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:24 | [X](https://x.com/higgsfield_ai/status/2131666142129537058) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-537058) |
-| A 184-acre garden with 38,219 trees in Three.js | [@victornunez](https://x.com/victornunez) | 1:00 | [X](https://x.com/victornunez/status/2132140748183109859) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/victornunez-109859) |
-| A Blender shot from wireframe to final render | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:20 | [X](https://x.com/higgsfield_ai/status/2131500862757560344) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-560344) |
-| Sixteen generations from Arena's tests | [@arena](https://x.com/arena) | 2:06 | [X](https://x.com/arena/status/2131506410844561861) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/arena-561861) |
-| A stop-motion claymation rendered headless in Blender | [@ChrisGPT](https://x.com/ChrisGPT) | 0:10 | [X](https://x.com/ChrisGPT/status/2131497771006046484) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/chrisgpt-046484) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2131710174582960467"><img src="https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg?name=small" alt="Something ends, something begins: 12 hours in Unreal and Blender" width="100%"></a><br>
+<sub>▶ 1:24</sub> <b>Something ends, something begins: 12 hours in Unreal and Blender</b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · <a href="https://x.com/xikhar/status/2131710174582960467">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/xikhar-960467">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dimillian/status/2131676819099361417"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676259318939648/img/QWalpnq3MUB8JRuK.jpg?name=small" alt="Afterlight, global illumination in the browser" width="100%"></a><br>
+<sub>▶ 0:30</sub> <b>Afterlight, global illumination in the browser</b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · <a href="https://x.com/Dimillian/status/2131676819099361417">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/dimillian-361417">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/krishnerkar/status/2131877531280347304"><img src="https://pbs.twimg.com/amplify_video_thumb/2131872402816765952/img/Xe0SxlHfebtWsjdg.jpg?name=small" alt="144 years of the Sagrada Família in one timelapse" width="100%"></a><br>
+<sub>▶ 2:00</sub> <b>144 years of the Sagrada Família in one timelapse</b><br>
+<sub><a href="https://x.com/krishnerkar">@krishnerkar</a> · <a href="https://x.com/krishnerkar/status/2131877531280347304">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/krishnerkar-347304">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/studio_yebisu/status/2131579293029597259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ.jpg?name=small" alt="A 19-shot film rendered in C++ with no footage" width="100%"></a><br>
+<sub>▶ 1:00</sub> <b>A 19-shot film rendered in C++ with no footage</b><br>
+<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <a href="https://x.com/studio_yebisu/status/2131579293029597259">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/studio-yebisu-597259">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2131793126889271687"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786152868786176/img/H1zzyY2N2zHB-9xV.jpg?name=small" alt="An aerial film over procedural landscapes" width="100%"></a><br>
+<sub>▶ 0:40</sub> <b>An aerial film over procedural landscapes</b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="https://x.com/LexnLin/status/2131793126889271687">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/lexnlin-271687">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pter/status/2131511624758669562"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508721465663488/img/hm9Z33VnQKuHIhrU.jpg?name=small" alt="An ocean with 50,000 living species" width="100%"></a><br>
+<sub>▶ 0:50</sub> <b>An ocean with 50,000 living species</b><br>
+<sub><a href="https://x.com/pter">@pter</a> · <a href="https://x.com/pter/status/2131511624758669562">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/pter-669562">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/korodesign/status/2131615964735348974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131602929002098688/img/bMKT_iaLcQB1WCnU.jpg?name=small" alt="A human hand modeled entirely in code" width="100%"></a><br>
+<sub>▶ 0:14</sub> <b>A human hand modeled entirely in code</b><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · <a href="https://x.com/korodesign/status/2131615964735348974">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/korodesign-348974">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="https://pbs.twimg.com/amplify_video_thumb/2131644669582782464/img/c77pPVpAtvCdHLCm.jpg?name=small" alt="WALL·E rebuilt in Blender, down to 84 tread links" width="100%"></a><br>
+<sub>▶ 0:60</sub> <b>WALL·E rebuilt in Blender, down to 84 tread links</b><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="https://x.com/ChrisGPT/status/2131645663578653095">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/chrisgpt-653095">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/dkundel/status/2131537806073684464"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg?name=small" alt="A forest drive from a renderer built from scratch" width="100%"></a><br>
+<sub>▶ 0:40</sub> <b>A forest drive from a renderer built from scratch · <i>prompt shared</i></b><br>
+<sub><a href="https://x.com/dkundel">@dkundel</a> · <a href="https://x.com/dkundel/status/2131537806073684464">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/dkundel-684464">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/higgsfield_ai/status/2131666142129537058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665957491974144/img/RAoenOACVLaSy_-6.jpg?name=small" alt="A night-time rain simulation" width="100%"></a><br>
+<sub>▶ 0:24</sub> <b>A night-time rain simulation</b><br>
+<sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="https://x.com/higgsfield_ai/status/2131666142129537058">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-537058">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/victornunez/status/2132140748183109859"><img src="https://pbs.twimg.com/amplify_video_thumb/2132132104230027265/img/UlKtixFAssn5WEp8.jpg?name=small" alt="A 184-acre garden with 38,219 trees in Three.js" width="100%"></a><br>
+<sub>▶ 1:00</sub> <b>A 184-acre garden with 38,219 trees in Three.js</b><br>
+<sub><a href="https://x.com/victornunez">@victornunez</a> · <a href="https://x.com/victornunez/status/2132140748183109859">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/victornunez-109859">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/higgsfield_ai/status/2131500862757560344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500304059502592/img/mAx_Jyl9BDL88Re7.jpg?name=small" alt="A Blender shot from wireframe to final render" width="100%"></a><br>
+<sub>▶ 0:20</sub> <b>A Blender shot from wireframe to final render</b><br>
+<sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="https://x.com/higgsfield_ai/status/2131500862757560344">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-560344">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/arena/status/2131506410844561861"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505633170214912/img/8Jmablx2ymozBARu.jpg?name=small" alt="Sixteen generations from Arena's tests" width="100%"></a><br>
+<sub>▶ 2:06</sub> <b>Sixteen generations from Arena's tests</b><br>
+<sub><a href="https://x.com/arena">@arena</a> · <a href="https://x.com/arena/status/2131506410844561861">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/arena-561861">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ChrisGPT/status/2131497771006046484"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497751225503744/img/hrrocE-FDbAaeXBh.jpg?name=small" alt="A stop-motion claymation rendered headless in Blender" width="100%"></a><br>
+<sub>▶ 0:10</sub> <b>A stop-motion claymation rendered headless in Blender</b><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="https://x.com/ChrisGPT/status/2131497771006046484">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/chrisgpt-046484">Skillrove</a></sub>
+</td>
+</tr>
+</table>
 
 ### Motion graphics (8)
 
-| Video | Creator | Length | Watch |
-| --- | --- | --- | --- |
-| A 64 KB demo written in ARM assembly | [@0x00B1](https://x.com/0x00B1) | 0:38 | [X](https://x.com/0x00B1/status/2131492760255369600) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/0x00b1-369600) |
-| A short story rendered in C++ | [@petergostev](https://x.com/petergostev) | 2:03 | [X](https://x.com/petergostev/status/2131526550495588660) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/petergostev-588660) |
-| A cat pushes a glass off the table | [@gabrielchua](https://x.com/gabrielchua) | 0:27 | [X](https://x.com/gabrielchua/status/2131479019971555620) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/gabrielchua-555620) |
-| A shot animated entirely in code | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:24 | [X](https://x.com/higgsfield_ai/status/2131507598625255747) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-255747) |
-| Astra says hello to the world in one shot · prompt shared | [@gabrielchua](https://x.com/gabrielchua) | 1:04 | [X](https://x.com/gabrielchua/status/2131510090822029437) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/gabrielchua-029437) |
-| An original piano piece, composed and animated | [@rvm0n_](https://x.com/rvm0n_) | 1:12 | [X](https://x.com/rvm0n_/status/2131476626332692831) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/rvm0n-692831) |
-| A short film about itself, narrated in its own voice | [@alexgetmancom](https://x.com/alexgetmancom) | 0:39 | [X](https://x.com/alexgetmancom/status/2131500103261384898) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/alexgetmancom-384898) |
-| A pelican on a bicycle that vanishes when paused | [@0x0SojalSec](https://x.com/0x0SojalSec) | 0:06 | [X](https://x.com/0x0SojalSec/status/2131483885548797987) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/0x0sojalsec-797987) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0x00B1/status/2131492760255369600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg?name=small" alt="A 64 KB demo written in ARM assembly" width="100%"></a><br>
+<sub>▶ 0:38</sub> <b>A 64 KB demo written in ARM assembly</b><br>
+<sub><a href="https://x.com/0x00B1">@0x00B1</a> · <a href="https://x.com/0x00B1/status/2131492760255369600">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/0x00b1-369600">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/petergostev/status/2131526550495588660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526095178514432/img/5gVtI5sS3FMaA13l.jpg?name=small" alt="A short story rendered in C++" width="100%"></a><br>
+<sub>▶ 2:03</sub> <b>A short story rendered in C++</b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="https://x.com/petergostev/status/2131526550495588660">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/petergostev-588660">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gabrielchua/status/2131479019971555620"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478192741580800/img/Mwg6cgDStkYfLM1f.jpg?name=small" alt="A cat pushes a glass off the table" width="100%"></a><br>
+<sub>▶ 0:27</sub> <b>A cat pushes a glass off the table</b><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · <a href="https://x.com/gabrielchua/status/2131479019971555620">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/gabrielchua-555620">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/higgsfield_ai/status/2131507598625255747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505715110191104/img/Oo4LJCttZftDf_oy.jpg?name=small" alt="A shot animated entirely in code" width="100%"></a><br>
+<sub>▶ 0:24</sub> <b>A shot animated entirely in code</b><br>
+<sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="https://x.com/higgsfield_ai/status/2131507598625255747">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-255747">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gabrielchua/status/2131510090822029437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508087584690176/img/lScYyT6puw6QFeeZ.jpg?name=small" alt="Astra says hello to the world in one shot" width="100%"></a><br>
+<sub>▶ 1:04</sub> <b>Astra says hello to the world in one shot · <i>prompt shared</i></b><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · <a href="https://x.com/gabrielchua/status/2131510090822029437">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/gabrielchua-029437">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rvm0n_/status/2131476626332692831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475448202772480/img/AemPn5iWAM6JYrfe.jpg?name=small" alt="An original piano piece, composed and animated" width="100%"></a><br>
+<sub>▶ 1:12</sub> <b>An original piano piece, composed and animated</b><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · <a href="https://x.com/rvm0n_/status/2131476626332692831">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/rvm0n-692831">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/alexgetmancom/status/2131500103261384898"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499158506725376/img/-GJ-FxihCpjRXEDQ.jpg?name=small" alt="A short film about itself, narrated in its own voice" width="100%"></a><br>
+<sub>▶ 0:39</sub> <b>A short film about itself, narrated in its own voice</b><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · <a href="https://x.com/alexgetmancom/status/2131500103261384898">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/alexgetmancom-384898">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0x0SojalSec/status/2131483885548797987"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480694484594689/img/cRD7n_MFYKVDUr7j.jpg?name=small" alt="A pelican on a bicycle that vanishes when paused" width="100%"></a><br>
+<sub>▶ 0:06</sub> <b>A pelican on a bicycle that vanishes when paused</b><br>
+<sub><a href="https://x.com/0x0SojalSec">@0x0SojalSec</a> · <a href="https://x.com/0x0SojalSec/status/2131483885548797987">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/0x0sojalsec-797987">Skillrove</a></sub>
+</td>
+</tr>
+</table>
 
 ### Explainers (4)
 
-| Video | Creator | Length | Watch |
-| --- | --- | --- | --- |
-| Reading a face and voice for signs of lying | [@aimikoda](https://x.com/aimikoda) | 1:23 | [X](https://x.com/aimikoda/status/2131560823101546625) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/aimikoda-546625) |
-| A narrated house tour from a Zillow listing | [@venturetwins](https://x.com/venturetwins) | 1:20 | [X](https://x.com/venturetwins/status/2131605814012154240) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/venturetwins-154240) |
-| The LEGO brick patent, animated and narrated | [@cshapiro](https://x.com/cshapiro) | 1:02 | [X](https://x.com/cshapiro/status/2131853995526504647) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/cshapiro-504647) |
-| An SVG science explainer on bats and butterflies | [@op7418](https://x.com/op7418) | 0:46 | [X](https://x.com/op7418/status/2131667425284505865) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/op7418-505865) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aimikoda/status/2131560823101546625"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560308162383873/img/2lxWtyg69QfuW1SP.jpg?name=small" alt="Reading a face and voice for signs of lying" width="100%"></a><br>
+<sub>▶ 1:23</sub> <b>Reading a face and voice for signs of lying</b><br>
+<sub><a href="https://x.com/aimikoda">@aimikoda</a> · <a href="https://x.com/aimikoda/status/2131560823101546625">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/aimikoda-546625">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/venturetwins/status/2131605814012154240"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X.jpg?name=small" alt="A narrated house tour from a Zillow listing" width="100%"></a><br>
+<sub>▶ 1:20</sub> <b>A narrated house tour from a Zillow listing</b><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · <a href="https://x.com/venturetwins/status/2131605814012154240">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/venturetwins-154240">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/cshapiro/status/2131853995526504647"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853981013987328/img/ZnW0sz6eu-8YCgWI.jpg?name=small" alt="The LEGO brick patent, animated and narrated" width="100%"></a><br>
+<sub>▶ 1:02</sub> <b>The LEGO brick patent, animated and narrated</b><br>
+<sub><a href="https://x.com/cshapiro">@cshapiro</a> · <a href="https://x.com/cshapiro/status/2131853995526504647">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/cshapiro-504647">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/op7418/status/2131667425284505865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667074900721664/img/oRbFF2wbb0q-AwOW.jpg?name=small" alt="An SVG science explainer on bats and butterflies" width="100%"></a><br>
+<sub>▶ 0:46</sub> <b>An SVG science explainer on bats and butterflies</b><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · <a href="https://x.com/op7418/status/2131667425284505865">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/op7418-505865">Skillrove</a></sub>
+</td>
+</tr>
+</table>
 
 ### Model comparisons (4)
 
-| Video | Creator | Length | Watch |
-| --- | --- | --- | --- |
-| Astra, GPT-6.2 and Opus 5.5 edit the same video | [@motion_so](https://x.com/motion_so) | 1:18 | [X](https://x.com/motion_so/status/2131491238235025830) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/motion-so-025830) |
-| Fable 5.2 and Astra lay out the same circuit board | [@Michaelskywal](https://x.com/Michaelskywal) | 0:47 | [X](https://x.com/Michaelskywal/status/2131537854820188383) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/michaelskywal-188383) |
-| Astra and Fable 5.2 on the same prompt | [@Da7_Tech](https://x.com/Da7_Tech) | 1:05 | [X](https://x.com/Da7_Tech/status/2131495991136178293) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/da7-tech-178293) |
-| Astra and Gemini 4 Neon: a seaplane hit by lightning | [@petergyang](https://x.com/petergyang) | 0:20 | [X](https://x.com/petergyang/status/2131811612319428695) · [Skillrove](https://skillrove.dev/ai-videos/gpt-astra-6-3/petergyang-428695) |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/motion_so/status/2131491238235025830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491206672842752/img/YMDZxofVKY9ipvUr.jpg?name=small" alt="Astra, GPT-6.2 and Opus 5.5 edit the same video" width="100%"></a><br>
+<sub>▶ 1:18</sub> <b>Astra, GPT-6.2 and Opus 5.5 edit the same video</b><br>
+<sub><a href="https://x.com/motion_so">@motion_so</a> · <a href="https://x.com/motion_so/status/2131491238235025830">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/motion-so-025830">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Michaelskywal/status/2131537854820188383"><img src="https://pbs.twimg.com/amplify_video_thumb/2131536178474053632/img/4XLn-7DLCMv_PP9w.jpg?name=small" alt="Fable 5.2 and Astra lay out the same circuit board" width="100%"></a><br>
+<sub>▶ 0:47</sub> <b>Fable 5.2 and Astra lay out the same circuit board</b><br>
+<sub><a href="https://x.com/Michaelskywal">@Michaelskywal</a> · <a href="https://x.com/Michaelskywal/status/2131537854820188383">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/michaelskywal-188383">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Da7_Tech/status/2131495991136178293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492966506074112/img/vbt237K2BZvfIsL9.jpg?name=small" alt="Astra and Fable 5.2 on the same prompt" width="100%"></a><br>
+<sub>▶ 1:05</sub> <b>Astra and Fable 5.2 on the same prompt</b><br>
+<sub><a href="https://x.com/Da7_Tech">@Da7_Tech</a> · <a href="https://x.com/Da7_Tech/status/2131495991136178293">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/da7-tech-178293">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/petergyang/status/2131811612319428695"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811573966786560/img/1hiV4vAl9x-hJV_V.jpg?name=small" alt="Astra and Gemini 4 Neon: a seaplane hit by lightning" width="100%"></a><br>
+<sub>▶ 0:20</sub> <b>Astra and Gemini 4 Neon: a seaplane hit by lightning</b><br>
+<sub><a href="https://x.com/petergyang">@petergyang</a> · <a href="https://x.com/petergyang/status/2131811612319428695">Watch on X</a> · <a href="https://skillrove.dev/ai-videos/gpt-astra-6-3/petergyang-428695">Skillrove</a></sub>
+</td>
+</tr>
+</table>
 
 Likes were read on 2026-12-14. Titles are ours; every video belongs to its creator.
 
