@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-一份开放的精选清单，收录人们用 OpenAI GPT-6.3 Astra 做出的视频：游戏、3D 场景、发布片、讲解视频和模型对比，每条都链接到创作者在 X 上的原帖。目前共 47 个视频。
+一份开放的精选清单，收录人们用 OpenAI GPT-6.3 Astra 做出的视频：游戏、3D 场景、发布片、讲解视频和模型对比，每条都链接到创作者在 X 上的原帖。目前共 58 个视频。
 
 **带分类筛选和内嵌播放器的浏览页面：[skillrove.dev/zh/ai-videos/gpt-astra-6-3](https://skillrove.dev/zh/ai-videos/gpt-astra-6-3)。**
 
 ## 合集
 
-- [GPT-6.3 Astra](#gpt-63-astra) (OpenAI, 2026-12-11): 47 个视频
+- [GPT-6.3 Astra](#gpt-63-astra) (OpenAI, 2026-12-11): 58 个视频
 
 ## GPT-6.3 Astra
 
@@ -27,7 +27,7 @@
 
 </details>
 
-### 发布片 (4)
+### 发布片 (5)
 
 <table>
 <tr>
@@ -49,6 +49,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2131512792993943833"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511826928095233/img/xgm0iAnfe4QFRnnT.jpg?name=small" alt="不到一小时做出的 Codex 持续模式宣传片" width="100%"></a><br>
+<sub>▶ 0:40</sub> <b>不到一小时做出的 Codex 持续模式宣传片</b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="https://x.com/LexnLin/status/2131512792993943833">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/lexnlin-943833">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/imikerussell/status/2131500027340116177"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131499791397834752/pu/img/MW-hIK7F_2mRO0kF.jpg?name=small" alt="一段简介生成的新职位宣布视频" width="100%"></a><br>
 <sub>▶ 0:18</sub> <b>一段简介生成的新职位宣布视频</b><br>
 <sub><a href="https://x.com/imikerussell">@imikerussell</a> · <a href="https://x.com/imikerussell/status/2131500027340116177">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/imikerussell-116177">Skillrove</a></sub>
@@ -56,7 +61,7 @@
 </tr>
 </table>
 
-### 游戏 (13)
+### 游戏 (16)
 
 <table>
 <tr>
@@ -78,6 +83,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/skirano/status/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg?name=small" alt="持续模式跑了 24 小时做出的赛车游戏" width="100%"></a><br>
+<sub>▶ 1:15</sub> <b>持续模式跑了 24 小时做出的赛车游戏</b><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · <a href="https://x.com/skirano/status/2131468244158726622">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/skirano-726622">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2131539183445446770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg?name=small" alt="围绕哥特大教堂的暗黑奇幻 RPG" width="100%"></a><br>
 <sub>▶ 0:56</sub> <b>围绕哥特大教堂的暗黑奇幻 RPG</b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="https://x.com/TokenGremlin/status/2131539183445446770">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/tokengremlin-446770">Skillrove</a></sub>
@@ -87,18 +97,25 @@
 <sub>▶ 0:47</sub> <b>从开放世界赛车变成赛博朋克</b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="https://x.com/TokenGremlin/status/2132062028676112460">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/tokengremlin-112460">Skillrove</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/earthtojake/status/2131870709098107222"><img src="https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg?name=small" alt="以绘画风格在纽约街头摆荡" width="100%"></a><br>
 <sub>▶ 0:30</sub> <b>以绘画风格在纽约街头摆荡</b><br>
 <sub><a href="https://x.com/earthtojake">@earthtojake</a> · <a href="https://x.com/earthtojake/status/2131870709098107222">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/earthtojake-107222">Skillrove</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521688105791488/img/d6II_enIrrAVhevs.jpg?name=small" alt="GTA 风格城市，35 个模型均用 Blender 生成" width="100%"></a><br>
 <sub>▶ 2:00</sub> <b>GTA 风格城市，35 个模型均用 Blender 生成</b><br>
 <sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="https://x.com/kimmonismus/status/2131522912675156443">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/kimmonismus-156443">Skillrove</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488419553452032/img/kIS0vNXuqkS3oVCh.jpg?name=small" alt="一次生成的方块建造生存世界" width="100%"></a><br>
+<sub>▶ 0:13</sub> <b>一次生成的方块建造生存世界</b><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="https://x.com/Angaisb_/status/2131488533055463558">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/angaisb-463558">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cagyjan1/status/2131612331314688254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612298812997632/img/mxpZpxseF6p9bVol.jpg?name=small" alt="一个提示词加一次追问做出的休闲农场 MMO" width="100%"></a><br>
 <sub>▶ 0:30</sub> <b>一个提示词加一次追问做出的休闲农场 MMO</b><br>
@@ -109,12 +126,17 @@
 <sub>▶ 0:53</sub> <b>巴黎地铁：接入实时数据的 1:1 模拟</b><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · <a href="https://x.com/Dimillian/status/2131480908460957867">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/dimillian-957867">Skillrove</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488945527717888/img/IyvhKb-xzogdsU8T.jpg?name=small" alt="一个提示词做出的俯视角撤离射击游戏" width="100%"></a><br>
 <sub>▶ 0:50</sub> <b>一个提示词做出的俯视角撤离射击游戏</b><br>
 <sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · <a href="https://x.com/AlexFinn/status/2131489665664664023">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/alexfinn-664023">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Light20737818/status/2132124319904071994"><img src="https://pbs.twimg.com/amplify_video_thumb/2132123082378944512/img/hLkPto70633FS1PD.jpg?name=small" alt="三十分钟做出的二次元动作游戏" width="100%"></a><br>
+<sub>▶ 0:40</sub> <b>三十分钟做出的二次元动作游戏</b><br>
+<sub><a href="https://x.com/Light20737818">@Light20737818</a> · <a href="https://x.com/Light20737818/status/2132124319904071994">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/light20737818-071994">Skillrove</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/BLCNYY/status/2131511491702518091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg?name=small" alt="一小时做出的开放世界猫咪模拟器" width="100%"></a><br>
@@ -136,7 +158,7 @@
 </tr>
 </table>
 
-### 3D 场景 (14)
+### 3D 场景 (18)
 
 <table>
 <tr>
@@ -192,6 +214,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497478210084864/img/bh4PEpSVqQeDKq3o.jpg?name=small" alt="用代码渲染的庄子《逍遥游》" width="100%"></a><br>
+<sub>▶ 0:58</sub> <b>用代码渲染的庄子《逍遥游》</b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · <a href="https://x.com/lanshu/status/2131498828822085869">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/lanshu-085869">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/higgsfield_ai/status/2131666142129537058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665957491974144/img/RAoenOACVLaSy_-6.jpg?name=small" alt="夜间降雨模拟" width="100%"></a><br>
 <sub>▶ 0:24</sub> <b>夜间降雨模拟</b><br>
 <sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="https://x.com/higgsfield_ai/status/2131666142129537058">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/higgsfield-ai-537058">Skillrove</a></sub>
@@ -201,13 +228,13 @@
 <sub>▶ 1:00</sub> <b>用 Three.js 打造 184 英亩、38,219 棵树的花园</b><br>
 <sub><a href="https://x.com/victornunez">@victornunez</a> · <a href="https://x.com/victornunez/status/2132140748183109859">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/victornunez-109859">Skillrove</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/higgsfield_ai/status/2131500862757560344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500304059502592/img/mAx_Jyl9BDL88Re7.jpg?name=small" alt="一个 Blender 镜头，从线框到最终渲染" width="100%"></a><br>
 <sub>▶ 0:20</sub> <b>一个 Blender 镜头，从线框到最终渲染</b><br>
 <sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="https://x.com/higgsfield_ai/status/2131500862757560344">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/higgsfield-ai-560344">Skillrove</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/arena/status/2131506410844561861"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505633170214912/img/8Jmablx2ymozBARu.jpg?name=small" alt="Arena 测试中的 16 个生成结果" width="100%"></a><br>
 <sub>▶ 2:06</sub> <b>Arena 测试中的 16 个生成结果</b><br>
@@ -219,9 +246,26 @@
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="https://x.com/ChrisGPT/status/2131497771006046484">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/chrisgpt-046484">Skillrove</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/imikerussell/status/2131510278424551483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510101483585536/img/8mUMXdKvOYMbJbpn.jpg?name=small" alt="《塞浦路斯的一天》：自写渲染器的 90 秒短片" width="100%"></a><br>
+<sub>▶ 1:30</sub> <b>《塞浦路斯的一天》：自写渲染器的 90 秒短片</b><br>
+<sub><a href="https://x.com/imikerussell">@imikerussell</a> · <a href="https://x.com/imikerussell/status/2131510278424551483">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/imikerussell-551483">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Kisalay_/status/2131504247506411712"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504179239956480/img/RFQ5QRy2nHj1xwtH.jpg?name=small" alt="小蝴蝶鱼 Pip 的 Blender 动画短片" width="100%"></a><br>
+<sub>▶ 1:45</sub> <b>小蝴蝶鱼 Pip 的 Blender 动画短片</b><br>
+<sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · <a href="https://x.com/Kisalay_/status/2131504247506411712">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/kisalay-411712">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/bencongyyds/status/2131968424393982455"><img src="https://pbs.twimg.com/amplify_video_thumb/2131968285600329728/img/ot5tuOjWgOFTtrwb.jpg?name=small" alt="荧光莲花上的萤火虫" width="100%"></a><br>
+<sub>▶ 0:15</sub> <b>荧光莲花上的萤火虫</b><br>
+<sub><a href="https://x.com/bencongyyds">@bencongyyds</a> · <a href="https://x.com/bencongyyds/status/2131968424393982455">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/bencongyyds-982455">Skillrove</a></sub>
+</td>
+</tr>
 </table>
 
-### 动态图形 (8)
+### 动态图形 (10)
 
 <table>
 <tr>
@@ -231,17 +275,22 @@
 <sub><a href="https://x.com/0x00B1">@0x00B1</a> · <a href="https://x.com/0x00B1/status/2131492760255369600">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/0x00b1-369600">Skillrove</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Kezzardrix/status/2131645116062515416"><img src="https://pbs.twimg.com/amplify_video_thumb/2131644773224398848/img/wpQ_h80LwGIDOGEW.jpg?name=small" alt="C++ 和 GLSL 写出的忧郁大叔之舞，配乐也是代码" width="100%"></a><br>
+<sub>▶ 2:30</sub> <b>C++ 和 GLSL 写出的忧郁大叔之舞，配乐也是代码</b><br>
+<sub><a href="https://x.com/Kezzardrix">@Kezzardrix</a> · <a href="https://x.com/Kezzardrix/status/2131645116062515416">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/kezzardrix-515416">Skillrove</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131526550495588660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526095178514432/img/5gVtI5sS3FMaA13l.jpg?name=small" alt="用 C++ 渲染的短篇故事" width="100%"></a><br>
 <sub>▶ 2:03</sub> <b>用 C++ 渲染的短篇故事</b><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="https://x.com/petergostev/status/2131526550495588660">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/petergostev-588660">Skillrove</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gabrielchua/status/2131479019971555620"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478192741580800/img/Mwg6cgDStkYfLM1f.jpg?name=small" alt="猫把玻璃杯推下桌子" width="100%"></a><br>
 <sub>▶ 0:27</sub> <b>猫把玻璃杯推下桌子</b><br>
 <sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · <a href="https://x.com/gabrielchua/status/2131479019971555620">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/gabrielchua-555620">Skillrove</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/higgsfield_ai/status/2131507598625255747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505715110191104/img/Oo4LJCttZftDf_oy.jpg?name=small" alt="完全用代码制作的动画镜头" width="100%"></a><br>
 <sub>▶ 0:24</sub> <b>完全用代码制作的动画镜头</b><br>
@@ -252,13 +301,13 @@
 <sub>▶ 1:04</sub> <b>Astra 一镜到底向世界问好 · <i>附提示词</i></b><br>
 <sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · <a href="https://x.com/gabrielchua/status/2131510090822029437">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/gabrielchua-029437">Skillrove</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131476626332692831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475448202772480/img/AemPn5iWAM6JYrfe.jpg?name=small" alt="原创钢琴曲，作曲并配上动画" width="100%"></a><br>
 <sub>▶ 1:12</sub> <b>原创钢琴曲，作曲并配上动画</b><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · <a href="https://x.com/rvm0n_/status/2131476626332692831">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/rvm0n-692831">Skillrove</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alexgetmancom/status/2131500103261384898"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499158506725376/img/-GJ-FxihCpjRXEDQ.jpg?name=small" alt="关于自己的短片，用自己的声音旁白" width="100%"></a><br>
 <sub>▶ 0:39</sub> <b>关于自己的短片，用自己的声音旁白</b><br>
@@ -270,9 +319,16 @@
 <sub><a href="https://x.com/0x0SojalSec">@0x0SojalSec</a> · <a href="https://x.com/0x0SojalSec/status/2131483885548797987">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/0x0sojalsec-797987">Skillrove</a></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/imikerussell/status/2131539204383310261"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131538774840483840/pu/img/qrvcRPzzYqR5gF0O.jpg?name=small" alt="20 秒短片，配乐和音效都是代码写的" width="100%"></a><br>
+<sub>▶ 0:20</sub> <b>20 秒短片，配乐和音效都是代码写的</b><br>
+<sub><a href="https://x.com/imikerussell">@imikerussell</a> · <a href="https://x.com/imikerussell/status/2131539204383310261">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/imikerussell-310261">Skillrove</a></sub>
+</td>
+</tr>
 </table>
 
-### 讲解视频 (4)
+### 讲解视频 (5)
 
 <table>
 <tr>
@@ -287,12 +343,17 @@
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · <a href="https://x.com/venturetwins/status/2131605814012154240">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/venturetwins-154240">Skillrove</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="https://pbs.twimg.com/media/HZTU3MxasAARCwF.jpg?name=small" alt="15 秒看免疫细胞吞噬细菌" width="100%"></a><br>
+<sub>▶ 0:15</sub> <b>15 秒看免疫细胞吞噬细菌</b><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · <a href="https://x.com/UniverseIce/status/2131562578136662109">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/universeice-662109">Skillrove</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/cshapiro/status/2131853995526504647"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853981013987328/img/ZnW0sz6eu-8YCgWI.jpg?name=small" alt="乐高积木专利的动画讲解" width="100%"></a><br>
 <sub>▶ 1:02</sub> <b>乐高积木专利的动画讲解</b><br>
 <sub><a href="https://x.com/cshapiro">@cshapiro</a> · <a href="https://x.com/cshapiro/status/2131853995526504647">在 X 观看</a> · <a href="https://skillrove.dev/zh/ai-videos/gpt-astra-6-3/cshapiro-504647">Skillrove</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/op7418/status/2131667425284505865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667074900721664/img/oRbFF2wbb0q-AwOW.jpg?name=small" alt="用 SVG 动画讲解蝙蝠与蝴蝶的科普视频" width="100%"></a><br>
 <sub>▶ 0:46</sub> <b>用 SVG 动画讲解蝙蝠与蝴蝶的科普视频</b><br>

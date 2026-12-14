@@ -187,6 +187,22 @@
       "prompt": false
     },
     {
+      "slug": "skirano-726622",
+      "url": "https://x.com/skirano/status/2131468244158726622",
+      "handle": "skirano",
+      "name": "Pietro Schirano",
+      "created": "2026-12-11T19:16:44Z",
+      "seconds": 75.0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg",
+      "likes": 6663,
+      "category": "game",
+      "title": {
+        "en": "A racing game built over a 24-hour persistent run",
+        "zh": "持续模式跑了 24 小时做出的赛车游戏"
+      },
+      "prompt": false
+    },
+    {
       "slug": "krishnerkar-347304",
       "url": "https://x.com/krishnerkar/status/2131877531280347304",
       "handle": "krishnerkar",
@@ -263,6 +279,22 @@
       "title": {
         "en": "Swinging through New York in a painterly style",
         "zh": "以绘画风格在纽约街头摆荡"
+      },
+      "prompt": false
+    },
+    {
+      "slug": "kezzardrix-515416",
+      "url": "https://x.com/Kezzardrix/status/2131645116062515416",
+      "handle": "Kezzardrix",
+      "name": "神田　竜",
+      "created": "2026-12-12T06:59:34Z",
+      "seconds": 150.0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131644773224398848/img/wpQ_h80LwGIDOGEW.jpg",
+      "likes": 3247,
+      "category": "motion",
+      "title": {
+        "en": "A gloomy man dancing, in C++ and GLSL with its own song",
+        "zh": "C++ 和 GLSL 写出的忧郁大叔之舞，配乐也是代码"
       },
       "prompt": false
     },
@@ -379,6 +411,22 @@
       "prompt": false
     },
     {
+      "slug": "angaisb-463558",
+      "url": "https://x.com/Angaisb_/status/2131488533055463558",
+      "handle": "Angaisb_",
+      "name": "Angel 🎄",
+      "created": "2026-12-11T20:37:22Z",
+      "seconds": 13.2,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131488419553452032/img/kIS0vNXuqkS3oVCh.jpg",
+      "likes": 1675,
+      "category": "game",
+      "title": {
+        "en": "A one-shot block-building survival world",
+        "zh": "一次生成的方块建造生存世界"
+      },
+      "prompt": false
+    },
+    {
       "slug": "cagyjan1-688254",
       "url": "https://x.com/cagyjan1/status/2131612331314688254",
       "handle": "cagyjan1",
@@ -407,6 +455,22 @@
       "title": {
         "en": "Astra, GPT-6.2 and Opus 5.5 edit the same video",
         "zh": "Astra、GPT-6.2 与 Opus 5.5 剪辑同一段视频"
+      },
+      "prompt": false
+    },
+    {
+      "slug": "lexnlin-943833",
+      "url": "https://x.com/LexnLin/status/2131512792993943833",
+      "handle": "LexnLin",
+      "name": "Leon Lin",
+      "created": "2026-12-11T22:13:46Z",
+      "seconds": 40.0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131511826928095233/img/xgm0iAnfe4QFRnnT.jpg",
+      "likes": 1518,
+      "category": "launch",
+      "title": {
+        "en": "A promo for Codex persistent mode, made in under an hour",
+        "zh": "不到一小时做出的 Codex 持续模式宣传片"
       },
       "prompt": false
     },
@@ -507,6 +571,22 @@
       "prompt": false
     },
     {
+      "slug": "universeice-662109",
+      "url": "https://x.com/UniverseIce/status/2131562578136662109",
+      "handle": "UniverseIce",
+      "name": "Ice Universe",
+      "created": "2026-12-12T01:31:35Z",
+      "seconds": 15.0,
+      "poster": "https://pbs.twimg.com/media/HZTU3MxasAARCwF.jpg",
+      "likes": 940,
+      "category": "explainer",
+      "title": {
+        "en": "An immune cell engulfing a bacterium, in 15 seconds",
+        "zh": "15 秒看免疫细胞吞噬细菌"
+      },
+      "prompt": false
+    },
+    {
       "slug": "gabrielchua-029437",
       "url": "https://x.com/gabrielchua/status/2131510090822029437",
       "handle": "gabrielchua",
@@ -521,6 +601,22 @@
         "zh": "Astra 一镜到底向世界问好"
       },
       "prompt": true
+    },
+    {
+      "slug": "lanshu-085869",
+      "url": "https://x.com/lanshu/status/2131498828822085869",
+      "handle": "lanshu",
+      "name": "岚叔",
+      "created": "2026-12-11T21:18:16Z",
+      "seconds": 58.0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131497478210084864/img/bh4PEpSVqQeDKq3o.jpg",
+      "likes": 911,
+      "category": "3d",
+      "title": {
+        "en": "Zhuangzi's Free and Easy Wandering, rendered in code",
+        "zh": "用代码渲染的庄子《逍遥游》"
+      },
+      "prompt": false
     },
     {
       "slug": "higgsfield-ai-537058",
@@ -615,6 +711,22 @@
       "title": {
         "en": "A Blender shot from wireframe to final render",
         "zh": "一个 Blender 镜头，从线框到最终渲染"
+      },
+      "prompt": false
+    },
+    {
+      "slug": "light20737818-071994",
+      "url": "https://x.com/Light20737818/status/2132124319904071994",
+      "handle": "Light20737818",
+      "name": "🎴",
+      "created": "2026-12-13T14:43:45Z",
+      "seconds": 40.3,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132123082378944512/img/hLkPto70633FS1PD.jpg",
+      "likes": 315,
+      "category": "game",
+      "title": {
+        "en": "An anime action game made in thirty minutes",
+        "zh": "三十分钟做出的二次元动作游戏"
       },
       "prompt": false
     },
@@ -779,6 +891,38 @@
       "prompt": false
     },
     {
+      "slug": "imikerussell-310261",
+      "url": "https://x.com/imikerussell/status/2131539204383310261",
+      "handle": "imikerussell",
+      "name": "Mike Russell",
+      "created": "2026-12-11T23:58:43Z",
+      "seconds": 20.0,
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2131538774840483840/pu/img/qrvcRPzzYqR5gF0O.jpg",
+      "likes": 6,
+      "category": "motion",
+      "title": {
+        "en": "A 20-second film with music and sound written as code",
+        "zh": "20 秒短片，配乐和音效都是代码写的"
+      },
+      "prompt": false
+    },
+    {
+      "slug": "imikerussell-551483",
+      "url": "https://x.com/imikerussell/status/2131510278424551483",
+      "handle": "imikerussell",
+      "name": "Mike Russell",
+      "created": "2026-12-11T22:03:46Z",
+      "seconds": 90.0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131510101483585536/img/8mUMXdKvOYMbJbpn.jpg",
+      "likes": 6,
+      "category": "3d",
+      "title": {
+        "en": "One Day in Cyprus, a 90-second film from its own renderer",
+        "zh": "《塞浦路斯的一天》：自写渲染器的 90 秒短片"
+      },
+      "prompt": false
+    },
+    {
       "slug": "blueskylh1-765156",
       "url": "https://x.com/blueskylh1/status/2131648594050765156",
       "handle": "blueskylh1",
@@ -791,6 +935,38 @@
       "title": {
         "en": "Mistcrown, a miniature town that evolves by itself",
         "zh": "雾冠镇：会自行演化的微缩小镇"
+      },
+      "prompt": false
+    },
+    {
+      "slug": "kisalay-411712",
+      "url": "https://x.com/Kisalay_/status/2131504247506411712",
+      "handle": "Kisalay_",
+      "name": "Kisalay",
+      "created": "2026-12-11T21:39:48Z",
+      "seconds": 105.0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131504179239956480/img/RFQ5QRy2nHj1xwtH.jpg",
+      "likes": 1,
+      "category": "3d",
+      "title": {
+        "en": "Pip, a butterflyfish short film rendered in Blender",
+        "zh": "小蝴蝶鱼 Pip 的 Blender 动画短片"
+      },
+      "prompt": false
+    },
+    {
+      "slug": "bencongyyds-982455",
+      "url": "https://x.com/bencongyyds/status/2131968424393982455",
+      "handle": "bencongyyds",
+      "name": "王本聪",
+      "created": "2026-12-13T04:24:17Z",
+      "seconds": 15.0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131968285600329728/img/ot5tuOjWgOFTtrwb.jpg",
+      "likes": 1,
+      "category": "3d",
+      "title": {
+        "en": "A firefly over glowing lotus flowers",
+        "zh": "荧光莲花上的萤火虫"
       },
       "prompt": false
     }
